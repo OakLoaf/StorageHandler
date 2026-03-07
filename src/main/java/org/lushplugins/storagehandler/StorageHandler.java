@@ -39,6 +39,8 @@ public final class StorageHandler {
             plugin.saveResource("storage.yml", false);
             plugin.getLogger().info("File Created: storage.yml");
         }
+
+        reload();
     }
 
     public JavaPlugin plugin() {
