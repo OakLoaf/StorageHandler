@@ -1,5 +1,5 @@
-name: ProjectName
+name: StorageHandler
 version: ${project.version}
-main: org.lushplugins.projectname.ProjectName
+main: org.lushplugins.storagehandler.StorageHandler
 api-version: '1.21'
-github-repo: ProjectOwner/ProjectName
+github-repo: ProjectOwner/StorageHandler
