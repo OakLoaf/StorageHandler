@@ -1,7 +1,6 @@
 plugins {
     `java-library`
     id("com.gradleup.shadow") version("9.3.1")
-    id("xyz.jpenilla.run-paper") version("3.0.2")
 }
 
 group = "org.lushplugins"
@@ -17,10 +16,12 @@ repositories {
 dependencies {
     // Dependencies
     compileOnly("io.papermc.paper:paper-api:1.21.7-R0.1-SNAPSHOT")
-
-    // Soft Dependencies
+    compileOnly("com.mysql:mysql-connector-j:8.3.0")
+    compileOnly("org.xerial:sqlite-jdbc:3.46.0.0")
 
     // Libraries
+    implementation("org.jooq:jooq:3.20.11")
+    implementation("com.zaxxer:HikariCP:7.0.2")
 }
 
 java {
@@ -36,32 +37,11 @@ java {
 tasks {
     withType<JavaCompile> {
         options.encoding = "UTF-8"
-        options.compilerArgs.add("-parameters")
     }
 
     shadowJar {
         minimize()
 
         archiveFileName.set("${project.name}-${project.version}.jar")
-    }
-
-    processResources{
-        filesMatching("plugin.yml") {
-            expand(project.properties)
-        }
-
-        inputs.property("version", rootProject.version)
-        filesMatching("plugin.yml") {
-            expand("version" to rootProject.version)
-        }
-    }
-
-    runServer {
-        minecraftVersion("1.21.11")
-
-        downloadPlugins {
-            modrinth("viaversion", "5.7.1")
-            modrinth("viabackwards", "5.7.1")
-        }
     }
 }

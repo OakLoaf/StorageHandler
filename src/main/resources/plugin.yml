@@ -1,5 +1,0 @@
-name: StorageHandler
-version: ${project.version}
-main: org.lushplugins.storagehandler.StorageHandler
-api-version: '1.21'
-github-repo: OakLoaf/StorageHandler
