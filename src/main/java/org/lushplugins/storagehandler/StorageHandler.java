@@ -32,7 +32,6 @@ public final class StorageHandler {
         System.setProperty("org.jooq.no-logo", "true");
         System.setProperty("org.jooq.no-tips", "true");
 
-
         this.plugin = plugin;
         this.threads = Executors.newFixedThreadPool(threads);
 
