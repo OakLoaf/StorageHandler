@@ -28,10 +28,9 @@ public final class StorageHandler {
     private Storage storage;
 
     private StorageHandler(JavaPlugin plugin, int threads) {
-        // Remove the jooq logo, version info and tips from logging to console
+        // Remove the jooq logo and tips from logging to console
         System.setProperty("org.jooq.no-logo", "true");
         System.setProperty("org.jooq.no-tips", "true");
-        System.setProperty("org.jooq.no-banner", "true");
 
 
         this.plugin = plugin;
