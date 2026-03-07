@@ -5,7 +5,7 @@ plugins {
 }
 
 group = "org.lushplugins"
-version = "0.0.1"
+version = "0.0.2"
 
 repositories {
     mavenLocal()
@@ -21,7 +21,7 @@ dependencies {
     compileOnly("org.xerial:sqlite-jdbc:3.46.0.0")
 
     // Libraries
-    implementation("org.jooq:jooq:3.20.11")
+    api("org.jooq:jooq:3.20.11")
     implementation("com.zaxxer:HikariCP:7.0.2")
 }
 
