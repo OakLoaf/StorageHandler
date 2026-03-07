@@ -28,6 +28,9 @@ public final class StorageHandler {
     private Storage storage;
 
     private StorageHandler(JavaPlugin plugin, int threads) {
+        // Remove the jooq logo from logging to console
+        System.setProperty("org.jooq.no-logo", "true");
+
         this.plugin = plugin;
         this.threads = Executors.newFixedThreadPool(threads);
 
