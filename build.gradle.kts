@@ -21,7 +21,7 @@ dependencies {
     compileOnly("org.xerial:sqlite-jdbc:3.51.2.0")
 
     // Libraries
-    api("org.jooq:jooq:3.20.11")
+    api("org.jooq:jooq:3.21.0")
     implementation("com.zaxxer:HikariCP:7.0.2")
 }
 
